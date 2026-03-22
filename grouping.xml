@@ -1,0 +1,16 @@
+
+<suite name="master" therad-count="5" parallel ="tests">
+
+    <groups>
+        <run>
+            <include name="sanity" />
+        </run>
+    </groups>
+    <test name="chromeTest" >
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.TC02_LoginSuite" />
+        </classes>
+    </test>
+
+</suite>

@@ -21,8 +21,8 @@ public class TC02_LoginSuite extends TestBase {
             loginPage = new LoginPage(driver);
             homePage.clickMyAccount();
             homePage.clickLoginButton();
-            loginPage.enterEmail("abcqq@gmail.com");
-            loginPage.enterPassword("Qwer1234!");
+            loginPage.enterEmail(p.getProperty("username"));
+            loginPage.enterPassword(p.getProperty("password"));
             loginPage.clickLogin();
 
             MyAccountPage myAccountPage = new MyAccountPage(driver);

@@ -1,0 +1,14 @@
+<suite name="testing" therad-count="5" parallel ="tests">
+    <listeners>
+        <listener class-name="utilities.ExtendReportManager"/>
+    </listeners>
+    <test name="chromeTest" >
+        <parameter name="browser" value="chrome"/>
+        <parameter name="os" value="windows"/>
+        <classes>
+            <!--<class name="tests.TC01_RegistrationSuite"/> -->
+            <class name="tests.TC02_LoginSuite" />
+        </classes>
+    </test>
+
+</suite>
